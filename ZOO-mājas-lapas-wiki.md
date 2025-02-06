@@ -11,14 +11,6 @@
 [README](https://github.com/MontaJav/DevOps_2.grupa/blob/main/README.md): Galvenais README fails, kas sniedz visaptverošu aprakstu par projekta repozitoriju un tā mērķiem.\
 [Dizaina vadlīnijas](): Šī lapa ietver norādes par projekta dizainu, tostarp krāsu paleti, tipogrāfiju un vizuālo identitāti.
 
-## Projekta komanda: 
-Monta Janvošāne \
-Kārlis Kalējs\
-Rihards Gackis\
-Lauris Otlans\
-Ilze Zauere Smilts\
-Stella Pone
-
 ## Projekta statuss
 
 
