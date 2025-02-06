@@ -24,9 +24,10 @@
 ## Noderīgas saites
 
 
-**Šeit ir pieejamie resursi, kas tika izmantoti bildēm ar bezmaksas(cc0) licenzi:**
+1. Šeit ir pieejamie resursi, kas tika izmantoti bildēm ar bezmaksas(cc0) licenzi:
 * [https://momenti.lv/#dzivnieks](https://momenti.lv/#dzivnieks)
 * [https://pixabay.com/images/search/zoo/](https://pixabay.com/images/search/zoo/)
 
+2. Informācija par html/css: https://www.w3schools.com/html/default.asp
 
 Varētu kādu darāmo darbu(fīču?) listi un sadalīt lai visi "iekomito".
