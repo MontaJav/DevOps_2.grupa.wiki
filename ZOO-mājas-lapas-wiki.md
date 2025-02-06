@@ -18,18 +18,17 @@ Stella Pone
 
 | Projekta posms| Statuss | Komentārs |
 | ------------- | ------------- | ------------- |
-| 1. Plānošana  |  ✅   | [Plānošanas dokumentācija pieejama šeit] () |
-| 2. Izstrāde | In progress  | [Plānošanas lapa pieejama šeit] () |
+| 1. Plānošana  |  ✅   | [Plānošanas dokumentācija pieejama šeit]() |
+| 2. Izstrāde | In progress  | [Izstrādes lapa pieejama šeit]() |
 |3. Testēšana | TBC  |  | 
 | 4. Uzturēšana| TBC  | |
 
 ## Noderīgas saites:
 
 
-**Šeit bildītes ar bezmaksas(cc0) licenzi:**
+**Šeit ir pieejamie resursi, kas tika izmantoti bildēm ar bezmaksas(cc0) licenzi:**
 * [https://momenti.lv/#dzivnieks](https://momenti.lv/#dzivnieks)
 * [https://pixabay.com/images/search/zoo/](https://pixabay.com/images/search/zoo/)
 
-Cepums brīvprātīgajam kas sataisīs izkārtojumu.
 
 Varētu kādu darāmo darbu(fīču?) listi un sadalīt lai visi "iekomito".
