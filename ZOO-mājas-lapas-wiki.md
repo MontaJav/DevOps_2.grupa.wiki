@@ -16,8 +16,8 @@
 
 | Projekta posms| Statuss | Komentārs |
 | ------------- | ------------- | ------------- |
-| 1. Plānošana  |  ✅   | [Plānošanas dokumentācija pieejama šeit]() |
-| 2. Izstrāde | In progress  | [Izstrādes dokumentācija pieejama šeit](https://github.com/MontaJav/DevOps_2.grupa/wiki/Pl%C4%81no%C5%A1anas-posms) |
+| 1. Plānošana  |  ✅   | [Plānošanas dokumentācija pieejama šeit](https://github.com/MontaJav/DevOps_2.grupa/wiki/Pl%C4%81no%C5%A1anas-posms) |
+| 2. Izstrāde | In progress  | [Izstrādes dokumentācija pieejama šeit](https://github.com/MontaJav/DevOps_2.grupa/wiki/Izstr%C4%81des-posms) |
 |3. Testēšana | TBC  |  | 
 | 4. Uzturēšana| TBC  | |
 
