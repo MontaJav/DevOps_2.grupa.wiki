@@ -1,7 +1,7 @@
 ## Vispārigi
 Šeit atrodas nepieciešamā informācija, norādes un saites, kas jums palīdzēs iepazīties ar šī projekta izstrādes procesu.
 
-[Definition of Ready (DoR)](): Šī lapa apraksta projekta "Definition of Ready", kas satur nosacījumus, kas jāizpilda, lai uzskatītu uzdevumu par gatavu darbam.\
+[Definition of Ready (DoR)](https://github.com/MontaJav/DevOps_2.grupa/wiki/Definition-of-Ready): Šī lapa apraksta projekta "Definition of Ready", kas satur nosacījumus, kas jāizpilda, lai uzskatītu uzdevumu par gatavu darbam.\
 [Definition of Done (DoD)](https://github.com/MontaJav/DevOps_2.grupa/wiki/Definition-of-Done): Šī lapa apraksta projekta "Definition of Done", kas satur nosacījumus, kas jāizpilda, lai uzdevums tiktu uzskatīts par pabeigtu.\
 [Acceptance criteria (AC)](https://github.com/MontaJav/DevOps_2.grupa/wiki/Acceptance-criteria): Šī lapa apraksta projekta "Acceptance criteria", kāds rezultāts tiek sagaidīts uzdevuma lai novērtētu, vai uzdevums ir izpildīts. 
 
