@@ -3,7 +3,7 @@
 
 [Definition of Ready (DoR)](): Šī lapa apraksta projekta "Definition of Ready", kas satur nosacījumus, kas jāizpilda, lai uzskatītu uzdevumu par gatavu darbam.\
 [Definition of Done (DoD)](): Šī lapa apraksta projekta "Definition of Done", kas satur nosacījumus, kas jāizpilda, lai uzdevums tiktu uzskatīts par pabeigtu.\
-[Acceptance criteria (AC)](): Šī lapa apraksta projekta "Acceptance criteria", kāds rezultāts tiek sagaidīts uzdevuma lai novērtētu, vai uzdevums ir izpildīts. 
+[Acceptance criteria (AC)](https://github.com/MontaJav/DevOps_2.grupa/wiki/Acceptance-criteria): Šī lapa apraksta projekta "Acceptance criteria", kāds rezultāts tiek sagaidīts uzdevuma lai novērtētu, vai uzdevums ir izpildīts. 
 
 ## Dokumentācija
 Šeit ir saites uz svarīgiem dokumentiem un resursiem, kas jums var noderēt, strādājot ar šo projektu:
