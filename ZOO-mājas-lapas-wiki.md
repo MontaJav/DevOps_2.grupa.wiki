@@ -5,6 +5,12 @@
 [Definition of Done (DoD)](): Šī lapa apraksta projekta "Definition of Done", kas satur nosacījumus, kas jāizpilda, lai uzdevums tiktu uzskatīts par pabeigtu.\
 [Acceptance criteria (AC)](): Šī lapa apraksta projekta "Acceptance criteria", kāds rezultāts tiek sagaidīts uzdevuma lai novērtētu, vai uzdevums ir izpildīts. 
 
+## Dokumentācija
+Šeit ir saites uz svarīgiem dokumentiem un resursiem, kas jums var noderēt, strādājot ar šo projektu:
+
+[README](https://github.com/MontaJav/DevOps_2.grupa/blob/main/README.md): Galvenais README fails, kas sniedz visaptverošu aprakstu par projekta repozitoriju un tā mērķiem.\
+[Dizaina vadlīnijas](): Šī lapa ietver norādes par projekta dizainu, tostarp krāsu paleti, tipogrāfiju un vizuālo identitāti.
+
 ## Projekta komanda: 
 Monta Janvošāne \
 Kārlis Kalējs\
@@ -13,17 +19,17 @@ Lauris Otlans\
 Ilze Zauere Smilts\
 Stella Pone
 
-## Projekta status
+## Projekta statuss
 
 
 | Projekta posms| Statuss | Komentārs |
 | ------------- | ------------- | ------------- |
 | 1. Plānošana  |  ✅   | [Plānošanas dokumentācija pieejama šeit]() |
-| 2. Izstrāde | In progress  | [Izstrādes lapa pieejama šeit]() |
+| 2. Izstrāde | In progress  | [Izstrādes dokumentācija pieejama šeit]() |
 |3. Testēšana | TBC  |  | 
 | 4. Uzturēšana| TBC  | |
 
-## Noderīgas saites:
+## Noderīgas saites
 
 
 **Šeit ir pieejamie resursi, kas tika izmantoti bildēm ar bezmaksas(cc0) licenzi:**
