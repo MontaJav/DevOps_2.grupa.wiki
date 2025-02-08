@@ -6,7 +6,7 @@ H1 - Noto Sans -  Regular 48px
 
 H2 - Noto Sans - Regular 40px
 
-Body - Noto Sans- Regular 20px
+Body - Noto Sans - Regular 20px
 
 Body BOLD - Noto Sans - Bold 20px
 
