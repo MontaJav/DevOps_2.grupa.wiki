@@ -9,7 +9,7 @@
 Šeit ir saites uz svarīgiem dokumentiem un resursiem, kas jums var noderēt, strādājot ar šo projektu:
 
 [README](https://github.com/MontaJav/DevOps_2.grupa/blob/main/README.md): Galvenais README fails, kas sniedz visaptverošu aprakstu par projekta repozitoriju un tā mērķiem.\
-[Dizaina vadlīnijas](): Šī lapa ietver norādes par projekta dizainu, tostarp krāsu paleti, tipogrāfiju un vizuālo identitāti.
+[Dizaina vadlīnijas](https://github.com/MontaJav/DevOps_2.grupa/wiki/Dizaina-vadl%C4%ABnijas): Šī lapa ietver norādes par projekta dizainu, tostarp krāsu paleti, tipogrāfiju un vizuālo identitāti.
 
 ## Projekta statuss
 
@@ -30,4 +30,4 @@
 
 2. Informācija par html/css: https://www.w3schools.com/html/default.asp
 
-Varētu kādu darāmo darbu(fīču?) listi un sadalīt lai visi "iekomito".
+
