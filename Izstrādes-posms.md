@@ -13,7 +13,3 @@ Tika noteiktas šādas atbildības sfēras:
 
 Sprint 1 (3.02 - 8.02) statuss
 
-| Uzdevums no sprint backlog  | Atbildīgais | Status|Komentārs (ja nepieciešams)|
-| ------------- | ------------- | ------------- | ------------- |
-| [ZOO-041: Izveidot kodolu lapas sadaļai Ekskursijas (test versiju)](https://github.com/users/MontaJav/projects/2/views/1?pane=issue&itemId=96340630&issue=MontaJav%7CDevOps_2.grupa%7C3) | IZS |  Done||
-
