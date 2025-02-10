@@ -17,6 +17,17 @@ Body BOLD - Noto Sans - Bold 20px
 ![image](https://github.com/user-attachments/assets/b58a503d-c992-49b9-a46e-9a824b1e2668)
 
 ***
+# **Galvene**
+
+![image](https://github.com/user-attachments/assets/153a08a8-62d1-4be4-b7b0-da0bec51b5a5)
+
+
+***
+# **Kājene**
+![image](https://github.com/user-attachments/assets/903e895f-62f1-4c01-87c8-3f6775a88f31)
+
+
+***
 
 # **Pogas**
 
