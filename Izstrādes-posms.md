@@ -10,6 +10,6 @@ Tika noteiktas šādas atbildības sfēras:
 | Ziedojumu lapa  | Stella Pone (SP)  |
 | Ekskursiju lapa  | Ilze Zauere Smilts (IZS)  |
 
+Darba uzdevumus un to statusu var redzēt [Project Board](https://github.com/users/MontaJav/projects/2/views/1). 
 
-Sprint 1 (3.02 - 8.02) statuss
 
