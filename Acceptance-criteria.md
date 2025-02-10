@@ -2,7 +2,7 @@ Akceptēšanas kritēriji ir unikāli katram uzdevumam. Akceptēšanas kritērij
 
 Piemēri:
 
-Katram produktam tiek attēlota bilde, nosaukums, cena.
-Produkti ar akcijas cenu ir vizuāli izcelti.
-Noklikšķinot uz bildes vai nosaukuma, tiek atvērta lapa ar plašāku aprakstu.
-Produktu var pievienot preču grozam.
+* Katram produktam tiek attēlota bilde, nosaukums, cena.
+* Produkti ar akcijas cenu ir vizuāli izcelti.
+* Noklikšķinot uz bildes vai nosaukuma, tiek atvērta lapa ar plašāku aprakstu.
+* Produktu var pievienot preču grozam.
