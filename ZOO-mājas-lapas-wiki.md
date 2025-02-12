@@ -5,8 +5,13 @@
 [Definition of Done (DoD)](https://github.com/MontaJav/DevOps_2.grupa/wiki/Definition-of-Done): Šī lapa apraksta projekta "Definition of Done", kas satur nosacījumus, kas jāizpilda, lai uzdevums tiktu uzskatīts par pabeigtu.\
 [Acceptance criteria (AC)](https://github.com/MontaJav/DevOps_2.grupa/wiki/Acceptance-criteria): Šī lapa apraksta projekta "Acceptance criteria", kāds rezultāts tiek sagaidīts uzdevuma lai novērtētu, vai uzdevums ir izpildīts. 
 
+## Darbs ar zariem (branching)
+Darbs komandā notiek github, kur tiek strādāts zaros (branches).\
+Gala darba versija ir redzama galvenajā zarā (branch) - main.\
+Katrs komandas dalībnieks savu uzdevumu veic atseviškā zarā (branch). Zaru nosaukums tiek veidots pēc principa: <functionality_name>. \
+Kad uzdevums pabeigts, tad tas tiek pievienots pie main zara. 
 
-Branching namaming <functionality_name>. 
+
 ## Dokumentācija
 Šeit ir saites uz svarīgiem dokumentiem un resursiem, kas jums var noderēt, strādājot ar šo projektu:
 
