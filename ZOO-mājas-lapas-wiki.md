@@ -5,6 +5,8 @@
 [Definition of Done (DoD)](https://github.com/MontaJav/DevOps_2.grupa/wiki/Definition-of-Done): Šī lapa apraksta projekta "Definition of Done", kas satur nosacījumus, kas jāizpilda, lai uzdevums tiktu uzskatīts par pabeigtu.\
 [Acceptance criteria (AC)](https://github.com/MontaJav/DevOps_2.grupa/wiki/Acceptance-criteria): Šī lapa apraksta projekta "Acceptance criteria", kāds rezultāts tiek sagaidīts uzdevuma lai novērtētu, vai uzdevums ir izpildīts. 
 
+
+Branching namaming <functionality_name>. 
 ## Dokumentācija
 Šeit ir saites uz svarīgiem dokumentiem un resursiem, kas jums var noderēt, strādājot ar šo projektu:
 
