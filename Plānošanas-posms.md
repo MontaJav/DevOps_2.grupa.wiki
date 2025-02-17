@@ -6,14 +6,12 @@ Devops kursa laikā tiek izveidota mājas lapa par ZOO. Tiek izstrādatas lapas 
 3. Biļetes
 4. Ekskursijas
 5. Kontakti
-6. Ziedojumi
 
 ## Resources
 
 1. Projekta komanda:
 * Monta Javnošāne
 * Kārlis Kalējs
-* Stella Pone
 * Rihards Gackis
 * Ilze Zauere Smilts
 * Lauris Otlans
