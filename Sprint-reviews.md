@@ -8,7 +8,7 @@ Izveidot skeletu mājas lapai par ZOO, kas saturēs šādas lapas: par mums, sā
 Mājas lapas lietotājs jebkurš kurš vēlas apmeklēt, uzzināt informāciju un iegādāties ZOO biļetes. Lietotājam nepieciešama viegla un saprotamu mājas lapu, lai iegūtu nepieciešamo informāciju. 
 
 ## Izdarītais
-* Shh atslēgas izveidotas;
+* SSH atslēgas izveidotas;
 * Kodols visām lapām tika izveidots;
 * Izveidots grozs, logo , header - menu;
 * Vienojāmies par CSS dizainu, kas tiks lietots katrai lapai;
