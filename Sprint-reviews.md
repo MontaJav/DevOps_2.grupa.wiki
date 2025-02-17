@@ -26,7 +26,7 @@ Mājas lapas lietotājs jebkurš kurš vēlas apmeklēt, uzzināt informāciju u
 
 ## Nākamā sprinta plānošana:
 
-### Mērkis: Novienādot dizaninus atbilstoši dizaina vadlīnijām visās lapās. 
+### Mērkis: Novienādot dizainus atbilstoši dizaina vadlīnijām visās lapās. 
 ### Vispārīgi uzdevumi nākamajam sprint:
 
 * NIC.lv reģistrēt savu domēnu <domēts>.id.lv
