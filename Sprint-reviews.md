@@ -20,8 +20,9 @@ Mājas lapas lietotājs jebkurš kurš vēlas apmeklēt, uzzināt informāciju u
 * Praktisko nodarību laikā sazvanīties visiem viss ērtāk ir 19.00, kad izrunājam status update;
 * Patika piedomāt pie vizuālā tēla, piemērtam, likt gifus;
 * Kopumā patika, ka katrs uzņemās inicatīvu kādā jomā un patika sastrādāties ar komandas biedriem;
-* Katrs veidoja savu CSS failu dizainam, kas šobrī nav parocīgi, komanda vienojās, ka efektīvāk būtu, ja būtu viens vienots fails. 
-
+* Katrs veidoja savu CSS failu dizainam, kas šobrī nav parocīgi, komanda vienojās, ka efektīvāk būtu, ja būtu viens vienots fails;
+* Pogas labāk taisīt kantainas nevis ieapaļas;
+* Uzdevuma numuri tika iepriekšs definēti katram 10 numuri, kas tika nolemts, ka nav efektīvākais risinājums, turpmāk katrs reģistrēs uzdevumu ar nākamo numuru.
 
 ## Nākamā sprinta plānošana:
 
@@ -32,7 +33,8 @@ Mājas lapas lietotājs jebkurš kurš vēlas apmeklēt, uzzināt informāciju u
 * Serveris lapai;
 * Gala versija footer;
 * Atsauksmes lapas nav izveidota;
-* Nav izveidota arhitektūra.
+* Nav izveidota arhitektūra;
+* Kantainas pogas katrā lapā un atjaunot to dizaina vadlīnijās.
 
 
 
