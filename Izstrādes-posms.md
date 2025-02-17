@@ -17,7 +17,6 @@ Projekta laikā tika noteiktas šādas atbildības sfēras par ZOO lapas apakšl
 | Jaunumu lapa  | Rihards Gackis (RG)  |
 | Kontaktu lapa  | Monta Javnošāne (MV)  |
 | Biļešu lapa  | Lauris Otlans (LO)  |
-| Ziedojumu lapa  | Stella Pone (SP)  |
 | Ekskursiju lapa  | Ilze Zauere Smilts (IZS)  |
 
 ## Uzdevumu status:
