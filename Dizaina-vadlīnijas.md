@@ -33,17 +33,17 @@ Body BOLD - Noto Sans - Bold 20px
 
 ## **Neaktīva poga**
 
-![image](https://github.com/user-attachments/assets/c813cde8-f1b6-47e3-9d68-bf315b772894)
+![image](https://github.com/user-attachments/assets/1119f8b4-c156-4fb6-a1b4-08092e11f5b2)
 
 **Stila parametri**
 
-![image](https://github.com/user-attachments/assets/c16bd605-595d-46e3-9908-136cabed1801)
+![image](https://github.com/user-attachments/assets/26bf2d8c-d69d-4c0a-9005-bc2c861a83be)
 
 ## **Pogas hover**
 
-![image](https://github.com/user-attachments/assets/3d084eff-cb96-40da-bbee-86df219b5830)
+![image](https://github.com/user-attachments/assets/b9601ff6-54b2-4c90-b7d5-c3b7c8021abb)
 
 **Stila parametri**
 
-![image](https://github.com/user-attachments/assets/5be247cd-03e5-4de4-8273-914f84da045b)
+![image](https://github.com/user-attachments/assets/415181c6-3e84-4203-974d-b06f0fe9f171)
 
