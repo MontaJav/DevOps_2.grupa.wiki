@@ -39,7 +39,7 @@ Body BOLD - Noto Sans - Bold 20px
 
 ***
 # **Kājene**
-![image](https://github.com/user-attachments/assets/903e895f-62f1-4c01-87c8-3f6775a88f31)
+<img width="724" alt="image" src="https://github.com/user-attachments/assets/5c5e803d-fd16-4972-a547-16d26cb17f46" />
 
 
 ***
