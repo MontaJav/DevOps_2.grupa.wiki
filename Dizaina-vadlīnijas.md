@@ -1,6 +1,6 @@
 ***
 
-*## web verijas lapas layout:** 1440 px
+## **WEB verijas lapas layout:** 1440 px
 
 **Logo izmērs:**
 
