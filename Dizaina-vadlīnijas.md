@@ -1,5 +1,17 @@
 ***
 
+*## web verijas lapas layout:** 1440 px
+**Logo izmērs:**
+<img width="232" alt="image" src="https://github.com/user-attachments/assets/0829ff77-4176-4bc8-b921-7f868a562907" />
+
+
+**Lielā banera izmēri:**
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/778c864e-f535-43ff-b77b-554a5cd1b1a7" />
+
+
+
+***
+
 # **Fonts**
 
 H1 - Noto Sans -  Regular 48px
