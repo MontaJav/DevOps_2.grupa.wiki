@@ -37,4 +37,7 @@ Kad uzdevums pabeigts, tad tas tiek pievienots pie main zara.
 
 2. Informācija par html/css: https://www.w3schools.com/html/default.asp
 
+## Arhitektūras zīmējums
+
+![arhitekt](https://github.com/user-attachments/assets/6068b753-c893-498e-a81e-63dd4644f1c1)
 
