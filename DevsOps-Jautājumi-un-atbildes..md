@@ -1,86 +1,79 @@
-### Situācija 1:
-DevOps speciālists strādā pie esošas lietotnes, kura izmanto dažādus AWS resursus un
+**Situācija 1:** DevOps speciālists strādā pie esošas lietotnes, kura izmanto dažādus AWS resursus un
 pakalpojumus. Viņam ir jāpārbauda, vai visi attiecīgie resursi ir konfigurēti ar atbilstošo AWS CLI
 versiju, lai nodrošinātu, ka visi attālinie skripti un procesi darbojas pareizi.
 
-### Jautājums: 
-Kādi soļi jāveic DevOps speciālistam, lai pārliecinātos, ka visi AWS resursi ir konfigurēti
+**Jautājums:** Kādi soļi jāveic DevOps speciālistam, lai pārliecinātos, ka visi AWS resursi ir konfigurēti
 pareizi un izmanto piemērotu AWS CLI versiju, nodrošinot attālinu skriptu un procesu pareizu
 darbību?
-### Risinajums:
+**Risinajums:**
 DevOps speciālistam jāveic šādi soļi, lai nodrošinātu, ka visi AWS resursi ir konfigurēti ar atbilstošo AWS CLI versiju:
 1. Pārbaudīt AWS CLI versiju:
-* Komandā aws --version var pārbaudīt pašreizējo instalēto AWS CLI versiju.
-* Ja versija ir novecojusi, DevOps speciālistam jāveic AWS CLI atjaunināšana, izmantojot:
-pip install --upgrade awscli
+* Komandā ```aws --version ``` var pārbaudīt pašreizējo instalēto AWS CLI versiju.
+* Ja versija ir novecojusi, DevOps speciālistam jāveic AWS CLI atjaunināšana, izmantojot: ``` pip install --upgrade awscli```
 * Ja tiek izmantots AWS CLI v2, to var lejupielādēt no AWS oficiālās mājaslapas vai izmantojot pakotņu pārvaldniekus (piemēram, brew MacOS, apt Ubuntu).
 2. Pārbaudīt, vai atbilstoša versija ir instalēta visos attālinātajos serveros:
-* Ja tiek izmantoti vairākas mašīnas, DevOps speciālists var izpildīt komandu aws --version katrā no tām, lai pārliecinātos, ka visi sistēmas serveri izmanto piemērotu versiju.
+* Ja tiek izmantoti vairākas mašīnas, DevOps speciālists var izpildīt komandu ```aws --version``` katrā no tām, lai pārliecinātos, ka visi sistēmas serveri izmanto piemērotu versiju.
 3. Automatizēt versijas pārbaudi:
 * Lai nodrošinātu konsekventu CLI versijas izmantošanu, var izveidot automatizētus skriptus, kas regulāri pārbauda CLI versijas un sūta brīdinājumus, ja nepieciešams atjauninājums.
 4. Pārbaudīt attālinātos skriptus:
 * Ja tiek izmantoti skripti, DevOps speciālistam jānodrošina, ka tie tiek izmantoti saskaņā ar jaunāko CLI versiju un darbojas pareizi ar šo versiju, bez veco funkciju vai parametrus izmantošanas.
 
-### Situācija 2: 
-DevOps speciālists pievienojas jūsu komandai, un viņam ir nepieciešams izveidot savu
+**Situācija 2:** DevOps speciālists pievienojas jūsu komandai, un viņam ir nepieciešams izveidot savu
 vietējo konfigurāciju AWS CLI, lai varētu sazināties ar AWS resursiem un pakalpojumiem.
-### Jautājums: 
-Kādi soļi būtu jāveic jaunajam DevOps speciālistam, lai izveidotu vietējo AWS CLI
+**Jautājums: ** Kādi soļi būtu jāveic jaunajam DevOps speciālistam, lai izveidotu vietējo AWS CLI
 konfigurāciju un nodrošinātu veiksmīgu mijiedarbību ar AWS resursiem un pakalpojumiem?
-### Risinājums:
+**Risinājums:**
 Jaunajam DevOps speciālistam jāveic šādi soļi, lai izveidotu vietējo AWS CLI konfigurāciju un nodrošinātu veiksmīgu mijiedarbību ar AWS resursiem:
 1. Instalēt AWS CLI:
-* Ja AWS CLI vēl nav instalēts, jādodas uz AWS oficiālo vietni un jāinstalē AWS CLI v2.
+* Ja AWS CLI vēl nav instalēts, jādodas uz AWS oficiālo vietni un jāinstalē AWS CLI v2 [šeit:](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-version.html).
 2. Izveidot AWS konfigurāciju:
 * Lai konfigurētu AWS CLI, DevOps speciālistam jāpārbauda AWS Access Key ID un AWS Secret Access Key. Pēc tam jāveic konfigurācijas komanda:
-aws configure
+```aws configure ```
 Norādiet:
+```
 AWS Access Key ID
 AWS Secret Access Key
-Default region name (piemēram, us-east-1)
-Default output format (piemēram, json)
+Default region name (mūsu gadījumā, us-east-2)
+Default output format (mūsu gadījumā, json) 
+ ```
 3. Pārbaudīt konfigurāciju:
 * Pēc konfigurēšanas DevOps speciālistam jāpārbauda, vai konfigurācija ir veiksmīga, izpildot:
-aws sts get-caller-identity
+```aws sts get-caller-identity  ```
 * Ja konfigurācija ir pareiza, komandai jāatgriež lietotāja identifikācijas informācija.
 4. Papildu drošības pasākumi:
 * Jāizveido specifiski AWS IAM lietotāja atļaujas un piekļuves politikas, lai nodrošinātu ierobežotu piekļuvi atbilstošajiem AWS resursiem.
 
-### Situācija 3: 
-DevOps speciālists strādā pie jaunas infrastruktūras izveides AWS, un viņam ir 
+** Situācija 3: ** DevOps speciālists strādā pie jaunas infrastruktūras izveides AWS, un viņam ir 
 nepieciešams izveidot jaunu SSH atslēgu pāru, lai varētu droši piekļūt jaunizveidotām EC2 
 instancēm.
-### Jautājums: 
-Kādi soļi būtu jāseko DevOps speciālistam, lai izveidotu jaunu SSH atslēgu pāru, kas 
+** Jautājums: ** Kādi soļi būtu jāseko DevOps speciālistam, lai izveidotu jaunu SSH atslēgu pāru, kas 
 nodrošinātu drošu pieslēgumu nesen izveidotajām EC2 instancēm AWS vidē?
 
-### Risinājums:
+**Risinājums:**
 DevOps speciālistam jāveic šādi soļi, lai izveidotu jaunu SSH atslēgu pāri:
 1. Izveidot SSH atslēgu pāri:
 * Komandā jāizpilda:
-ssh-keygen -t rsa -b 2048 -f my-key
+ ```ssh-keygen -t rsa -b 2048 -f my-key ```
 * Tas izveidos privāto un publisko atslēgu (my-key un my-key.pub).
 2. Augšupielādēt publisko atslēgu AWS:
 * DevOps speciālistam jāaugšupielādē publiskā atslēga EC2 Instance Key Pairs sadaļā AWS Management Console vai jāizmanto komanda:
 
-aws ec2 import-key-pair --key-name "my-key" --public-key-material file://my-key.pub
+ ```aws ec2 import-key-pair --key-name "my-key" --public-key-material file://my-key.pub ```
 3. Izveidot EC2 instanci ar jaunā atslēgas pāra izmantošanu:
 
 * Izveidojot EC2 instanci, jānorāda jaunais atslēgas pāris:
-aws ec2 run-instances --image-id ami-xxxxxxxx --count 1 --instance-type t2.micro --key-name my-key
+ ``` aws ec2 run-instances --image-id ami-xxxxxxxx --count 1 --instance-type t2.micro --key-name my-key  ```
 4. Pārliecināties, ka SSH piekļuve darbojas:
 
 * Izmantojot SSH, DevOps speciālists var piekļūt jaunizveidotajai instancēm ar šo atslēgu:
-ssh -i my-key ec2-user@<instance-public-ip>
+ ``` ssh -i my-key ec2-user@<instance-public-ip> ```
 
-### Situācija 4: 
-DevOps speciālists vēlas pārbaudīt informāciju par noteiktu SSH atslēgu pāru, lai 
+**Situācija 4: ** DevOps speciālists vēlas pārbaudīt informāciju par noteiktu SSH atslēgu pāru, lai 
 pārliecinātos, vai tā ir pareizi izveidota un konfigurēta.
-### Jautājums: 
-Kādi soļi jāveic, lai DevOps speciālists varētu pārliecināties, vai izvēlētais SSH atslēgu 
+** Jautājums: ** Kādi soļi jāveic, lai DevOps speciālists varētu pārliecināties, vai izvēlētais SSH atslēgu 
 pāris ir pareizi izveidots un konfigurēts, nodrošinot drošu pieslēgumu sistēmai?
 
-### Risinājums:
+**Risinājums:**
 DevOps speciālistam jāveic šādi soļi, lai pārliecinātos, ka SSH atslēgu pāris ir pareizi izveidots un konfigurēts:
 
 1. Pārbaudīt atslēgas pāra esamību:
@@ -90,31 +83,27 @@ DevOps speciālistam jāveic šādi soļi, lai pārliecinātos, ka SSH atslēgu 
 * AWS Management Console vai izmantojot komandu aws ec2 describe-key-pairs, DevOps speciālists var pārbaudīt, vai atslēgas pāris ir augšupielādēts un pieejams AWS vidē.
 3. Testēt SSH pieslēgumu:
 * DevOps speciālists var izmēģināt pieslēgties EC2 instancei, izmantojot attiecīgo atslēgu:
-ssh -i /path/to/private-key.pem ec2-user@<instance-public-ip>
+ ```ssh -i /path/to/private-key.pem ec2-user@<instance-public-ip> ```
 * Ja pieslēgums tiek veiksmīgi izveidots, atslēga ir konfigurēta pareizi.
-### Situācija 5: 
-DevOps speciālists strādā pie esošās EC2 infrastruktūras pārvaldības un vēlas iegūt 
+**Situācija 5: ** DevOps speciālists strādā pie esošās EC2 infrastruktūras pārvaldības un vēlas iegūt 
 informāciju par visām EC2 instancēm, kuras izmanto "t2.small" tipa instanču veidu.
-### Jautājums:
-Kā DevOps speciālists var iegūt precīzu informāciju par visām "t2.small" tipa EC2 
+**Jautājums:** Kā DevOps speciālists var iegūt precīzu informāciju par visām "t2.small" tipa EC2 
 instancēm, kas izmantotas esošajā infrastruktūrā, un kā šī informācija var palīdzēt viņam efektīvi 
 pārvaldīt resursus?
-###Risinājums:
-DevOps speciālistam jāveic šādi soļi, lai iegūtu informāciju par visām "t2.small" tipa EC2 instancēm:
+**Risinājums:** DevOps speciālistam jāveic šādi soļi, lai iegūtu informāciju par visām "t2.small" tipa EC2 instancēm:
 
 1. Izmantojot AWS CLI:
 * Lai iegūtu sarakstu ar visām instancēm, kas izmanto "t2.small" tipa, DevOps speciālists var izmantot šādu komandu:
-aws ec2 describe-instances --query "Reservations[].Instances[].[InstanceId,InstanceType]" --filters "Name=instance-type,Values=t2.small"
+```aws ec2 describe-instances --query "Reservations[].Instances[].[InstanceId,InstanceType]" --filters "Name=instance-type,Values=t2.small"  ```
 * Šī komanda atgriezīs sarakstu ar visām EC2 instancēm, kas izmanto šo instanču tipu.
 2. Pārvaldīt instanču izmantošanu un izmaksas:
 * Analizējot šos datus, DevOps speciālists var veikt optimizāciju, lai samazinātu izmaksas, pievienotu resursus vai veiktu mērogošanu, ja nepieciešams.
 3. Pārbaudīt resursu izmantošanu:
 * Pārbaudot instanču resursu patēriņu (piemēram, CPU, atmiņa), DevOps speciālists var secināt, vai "t2.small" instances tiek izmantotas optimāli vai nepieciešama to nomaiņa.
 
-### Situācija 6:
-DevOps speciālists vēlas iegūt informāciju par visām EC2 instancēm, kuras izmanto
+**Situācija 6:** DevOps speciālists vēlas iegūt informāciju par visām EC2 instancēm, kuras izmanto
 "t2.small" un "t2.medium" tipa instanču veidu.
-###Jautājums:
+**Jautājums:**
 Kādas metodes varētu izmantot DevOps speciālists, lai iegūtu informāciju par visām
 "t2.small" un "t2.medium" tipa EC2 instancēm, un kā šī informācija var kalpot viņam par labu
 pārvaldot infrastruktūru un resursus?
@@ -150,6 +139,7 @@ no eksistējošām instancēm AWS infrastruktūrā.
 **Jautājums:** Kāds būtu optimāls veids, kā DevOps speciālists varētu iegūt visus EC2 instanču
 nosaukumus (ja tie ir pievienoti tagiem) no esošajām instancēm jūsu AWS infrastruktūrā un kā šie
 nosaukumi varētu noderēt viņa darbā?
+
 
 **Risinājums:** Filtrēt un atlasīt instances ar atbilstošajiem tagiem (tag:Name).
 ```
