@@ -43,7 +43,7 @@ Mājas lapas lietotājs jebkurš kurš vēlas apmeklēt, uzzināt informāciju u
 Izveidot vienotu ZOO mājas lapas dizainu un katram izveidot savu domēnu NIC.lv
 
 
-##Izdarītais
+## Izdarītais
 * Daļa no CSS dizaina vienādota;
 * NIC.lv domēni izveidoti;
 * Lapa ir publiska;
