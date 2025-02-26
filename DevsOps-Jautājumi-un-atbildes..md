@@ -1,5 +1,55 @@
-sheit kaut kas buus
+### Situācija 6: DevOps speciālists vēlas iegūt informāciju par visām EC2 instancēm, kuras izmanto
+"t2.small" un "t2.medium" tipa instanču veidu.
+**Jautājums:** Kādas metodes varētu izmantot DevOps speciālists, lai iegūtu informāciju par visām
+"t2.small" un "t2.medium" tipa EC2 instancēm, un kā šī informācija var kalpot viņam par labu
+pārvaldot infrastruktūru un resursus?
 
+**Risinājums:** Izmantot AWS CLI lai filtrētu pēc instance type.
+```
+aws ec2 describe-instances --filters "Name=instance-type,Values=t2.small,t2.medium" --query "Reservations[*].Instances[*].[InstanceId,InstanceType,State.Name,Tags]" --output table
+```
+
+### Situācija 7: DevOps speciālists vēlas saņemt informāciju par visām "t2.small" tipa EC2 instancēm un
+to atribūtiem.
+**Jautājums:** Kāda būtu efektīva pieeja, lai DevOps speciālists varētu iegūt pilnīgu informāciju par
+visām "t2.small" tipa EC2 instancēm un izpētīt to atribūtus, lai veiktu precīzas analīzes?
+
+**Risinājums:** Izmantot describe-instances ar filtru instance-type=t2.small.
+```
+aws ec2 describe-instances --filters "Name=instance-type,Values=t2.small" --output json
+```
+
+### Situācija 8: DevOps speciālists vēlas iegūt vispārīgu informāciju par visām eksistējošajām EC2
+instancēm jūsu AWS infrastruktūrā.
+**Jautājums:** Kā varētu efektīvi iegūt vispārīgu informāciju par visām eksistējošajām EC2 instancēm
+jūsu AWS infrastruktūrā un kā šī informācija var noderēt viņam darbā ar infrastruktūru?
+
+**Risinājums:** Izmantot describe-instances bez filtriem.
+```
+aws ec2 describe-instances --query "Reservations[*].Instances[*].[InstanceId,InstanceType,State.Name]" --output table
+```
+
+### Situācija 9: DevOps speciālists vēlas iegūt visus EC2 instanču nosaukumus (ja tie ir norādīti tagos)
+no eksistējošām instancēm AWS infrastruktūrā.
+**Jautājums:** Kāds būtu optimāls veids, kā DevOps speciālists varētu iegūt visus EC2 instanču
+nosaukumus (ja tie ir pievienoti tagiem) no esošajām instancēm jūsu AWS infrastruktūrā un kā šie
+nosaukumi varētu noderēt viņa darbā?
+
+**Risinājums:** Filtrēt un atlasīt instances ar atbilstošajiem tagiem (tag:Name).
+```
+aws ec2 describe-instances --query "Reservations[*].Instances[*].Tags[?Key=='Name'].Value" --output text
+```
+
+### Situācija 10: DevOps speciālists vēlas iegūt informāciju par visām "t2.small" tipa EC2 instancēm,
+tostarp nosaukumu (ja tas ir norādīts tagos) un instancijas tipu.
+**Jautājums:** Kā viņš varētu precīzi iegūt informāciju par visām "t2.small" tipa EC2 instancēm, tostarp
+nosaukumu (ja tas ir norādīts tagos), kā arī pašu instancijas tipu, un kā šie dati varētu palīdzēt viņam
+veiksmīgi pārvaldīt un optimizēt infrastruktūru?
+
+**Risinājums:** Kombinēt filtrus un atlasīt konkrētus atribūtus.
+```
+aws ec2 describe-instances --filters "Name=instance-type,Values=t2.small" --query "Reservations[*].Instances[*].[InstanceId, InstanceType, Tags[?Key=='Name'].Value]" --output table
+```
 
 ### Situācija 11: DevOps speciālists vēlas apturēt noteiktas EC2 instancēs, lai ietaupītu resursus vai veiktu kādu apkopi.
 ### Jautājums: Kā viņš varētu efektīvi apturēt izvēlētās EC2 instancēs, lai sasniegtu resursu taupīšanas vai apkopes mērķus, un kādi būtu labākie veidi, kā to darīt, saglabājot datu un lietotnes nepieciešamību?
