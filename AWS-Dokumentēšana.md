@@ -1,6 +1,4 @@
-## AWS dokumentēšana
-
-### EC2 instances
+## EC2 instances
 
 Izveidojām EC2 instanci(VM)
 ![image](https://github.com/user-attachments/assets/212326b7-5fff-40a7-99e8-c0275c987bb9)
@@ -18,7 +16,7 @@ Vietu uz virtuālā diska atstājām kā default - 8GB gp3
 
 Augstāk redzamajā screenšotā var redzēt ka būtu noderējis zināt, ka ir jāizvēlas "Auto-assign public IP", lai nebūtu tālā problēmu ar DNS piesaisti ar Route 53 kur Public IPv4 adrese ir nepieciešama.
 
-### AWS Route 53
+## AWS Route 53
 
 Iekš Route 53 izveidojām "Hosted zone"
 
@@ -27,7 +25,7 @@ Iekš Route 53 izveidojām "Hosted zone"
 Pēc Hosted zone izveides pievienojām domēnu ar savu iepriekš-izveidoto publisko IPv4 adresi (skatīt screenšotu zemāk):
 ![image](https://github.com/user-attachments/assets/257e5792-6cc8-4455-98e5-a885c849edca)
 
-### IAM Access
+## IAM Access
 
 Lai citiem grupas biedriem būtu pieeja AWS instancei mēs izveidojām CLI Piekļuves atslēgas
 
@@ -36,7 +34,7 @@ Lai citiem grupas biedriem būtu pieeja AWS instancei mēs izveidojām CLI Piek�
 
 Grupas dalībniekiem varēja pieslēgties AWS ar izveidoto AWS Access key un Secret access key ar AWS CLI palīdzību.
 
-### Izaicinājumi vai problēmas AWS setup laikā
+## Izaicinājumi vai problēmas AWS setup laikā
 
 Vides izveidošanā bija šis un tas bet nekas tāds kas būtu labojams no mūsu (end-user) puses.
 Jaunas vides izprašana un informācijas pētīšana
