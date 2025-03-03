@@ -82,4 +82,5 @@ Grupas dalībniekiem varēja pieslēgties AWS ar izveidoto AWS Access key un Sec
 ### Izaicinājumi vai problēmas AWS setup laikā
 
 Vides izveidošanā bija šis un tas bet nekas tāds kas būtu labojams no mūsu (end-user) puses.
+Jaunas vides izprašana un informācijas pētīšana
 Ar komandas atbalstu viss bija "čiki-puki"
