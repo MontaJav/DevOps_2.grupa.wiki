@@ -74,7 +74,7 @@ Pēc Hosted zone izveides pievienojām domēnu ar savu iepriekš-izveidoto publi
 
 Lai citiem grupas biedriem būtu pieeja AWS instancei mēs izveidojām CLI Piekļuves atslēgas
 
-![image](https://github.com/user-attachments/assets/69709ae9-164c-44f4-a9ac-5d702f0e6b5c)
+![image](https://github.com/user-attachments/assets/23217570-7015-41e6-916f-de420cc5dd9c)
 ![image](https://github.com/user-attachments/assets/f7e373c1-f10d-4d8a-bc8b-7d03bb2175a0)
 
 Vides izveidošanā bija šis un tas bet nekas tāds kas būtu labojams no mūsu (end-user) puses.
