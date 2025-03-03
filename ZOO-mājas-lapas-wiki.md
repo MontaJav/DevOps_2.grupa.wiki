@@ -79,4 +79,7 @@ Lai citiem grupas biedriem būtu pieeja AWS instancei mēs izveidojām CLI Piek�
 
 Grupas dalībniekiem varēja pieslēgties AWS ar izveidoto AWS Access key un Secret access key ar AWS CLI palīdzību.
 
+### Izaicinājumi vai problēmas AWS setup laikā
+
 Vides izveidošanā bija šis un tas bet nekas tāds kas būtu labojams no mūsu (end-user) puses.
+Ar komandas atbalstu viss bija "čiki-puki"
