@@ -77,4 +77,6 @@ Lai citiem grupas biedriem būtu pieeja AWS instancei mēs izveidojām CLI Piek�
 ![image](https://github.com/user-attachments/assets/23217570-7015-41e6-916f-de420cc5dd9c)
 ![image](https://github.com/user-attachments/assets/f7e373c1-f10d-4d8a-bc8b-7d03bb2175a0)
 
+Grupas dalībniekiem varēja pieslēgties AWS ar izveidoto AWS Access key un Secret access key ar AWS CLI palīdzību.
+
 Vides izveidošanā bija šis un tas bet nekas tāds kas būtu labojams no mūsu (end-user) puses.
